@@ -1,26 +1,34 @@
 #API_TUTORIAL
+
+### 설명서 
+#### 이 API 설명 문서는 다른 스쿨의 API 이해를 돕기위해 만들었습니다. 읽으시면서 이해가 안가시는 부분은 알려주세요.  
+#### 기본적으로 로그인 이후의 API에 접근하는 모든 시도에는 **Headers**에 `{ "Authorization": "Token <token값>" }`를 포함시켜야 합니다.
+#### API 문서내에 있는 <>은 서로의 입력 혹은 출력값을 나타내는 기호입니다. 실제로 입력할 때는 빼고 입력하셔야 합니다.
+#### 글과 유저에는 기본적으로 데이터베이스에 저장되면 지워지기전까지 불변하는 고유한 숫자를 부여받습니다. 그 값을 id 라고 부르는데 pk도 id와 같은 것이라고 생각하셔도 무방합니다. 
+#### 아직 형식이 정해지지 않은 부분은 미정이라고 명시해 두었으며, 뷰를 완성하기 전이기 때문에 변화가 있을 수 있습니다. 양해 부탁드려요. 
+
 #1.0 Member
 ## DONE
-###1.1 [Signup](member/signup.md)
-###1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/login)
-###1.3 [Logout](member/logout.md)
+###1.1 [Signup]
+###1.2 [Login]
+###1.3 [Logout]
 
 
 ## To Do
-###1.4 [UserDetail](member/userdetail.md)
-###1.5 [PasswordFind](member/passwordfind.md)
-###1.6 [PasswordChange](member/passwordchange.md)
-###1.7 [EmailAuthentication](member/mailauth.md)
+###1.4 [UserDetail]
+###1.5 [PasswordFind]
+###1.6 [PasswordChange]
+###1.7 [EmailAuthentication]
 
 #2.0 Post
 ## Done
 
 ## To Do
-###2.1.0 [PostList-basic](post/postlist_basic.md)
-###2.1.1 [PostList-distance](post/postlist_distance.md)
-###2.1.2 [PostList-mylist](post/postlist_mylist.md)
-###2.1.3 [PostList-bookmarks](post/postlist_bookmarks.md)
-###2.1.4 [PostList-Hashsearch](post/postlist_hashsearch.md)
+###2.1.0 [PostList-basic]
+###2.1.1 [PostList-distance]
+###2.1.2 [PostList-mylist]
+###2.1.3 [PostList-bookmarks]
+###2.1.4 [PostList-Hashsearch]
 
 ###2.2 [PostDetail](post/postdetail.md)
 ###2.3 [PostAdd](post/postadd.md)
