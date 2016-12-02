@@ -1,7 +1,7 @@
 #1.0 Member
 ## DONE
 ###1.1 [Signup](member/signup.md)
-###1.2 [Login](member/login.md)
+###1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/login)
 ###1.3 [Logout](member/logout.md)
 
 
