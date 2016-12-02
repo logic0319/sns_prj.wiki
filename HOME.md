@@ -9,28 +9,28 @@
 
 #1.0 Member
 ## DONE
-###1.1 [Signup]
-###1.2 [Login]
-###1.3 [Logout]
+###1.1 Signup
+###1.2 Login
+###1.3 Logout
 
 
 ## To Do
-###1.4 [UserDetail]
-###1.5 [PasswordFind]
-###1.6 [PasswordChange]
-###1.7 [EmailAuthentication]
+###1.4 UserDetail
+###1.5 PasswordFind
+###1.6 PasswordChange
+###1.7 EmailAuthentication
 
 #2.0 Post
 ## Done
 
 ## To Do
-###2.1.0 [PostList-basic]
-###2.1.1 [PostList-distance]
-###2.1.2 [PostList-mylist]
-###2.1.3 [PostList-bookmarks]
-###2.1.4 [PostList-Hashsearch]
+###2.1.0 PostList-basic
+###2.1.1 PostList-distance
+###2.1.2 PostList-mylist
+###2.1.3 PostList-bookmarks
+###2.1.4 PostList-Hashsearch
 
-###2.2 [PostDetail](post/postdetail.md)
-###2.3 [PostAdd](post/postadd.md)
-###2.4 [PostEdit](post/postedit.md)
-###2.5 [PostDelete](post/postdelete.md)
+###2.2 PostDetail
+###2.3 PostAdd
+###2.4 PostEdit
+###2.5 PostDelete
