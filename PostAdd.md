@@ -1,4 +1,4 @@
-# PostDetailAdd
+# PostAdd
 ----
   Returns json data about PostDetailAdd
 
