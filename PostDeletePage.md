@@ -17,15 +17,13 @@
 	`None`
 * **Success Response:**
 
-  * **Code:** 200 <br />
-    **Content:** {"미정"}
+  * **Code:** 204 <br />
+    **Content:** No Content
  
-* **Error Response:** 
+* **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-    **Content: ** `{ "erros": "<error message>" }`
+    **Content: ** `{ "detail": "Not Found" }`
     
-  * **Code: ** 404 NOT FOUND <br />
-  **Content: ** `{ "errors": "<error message>"}`
-
+    
 
