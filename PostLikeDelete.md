@@ -19,11 +19,10 @@
 
 * **Success Response:**
 
-  * **Code:** 201 Created <br />
-  `None`
+  * **Code:** 204 No Content <br />
 
 * **Error Response:**
 
  **Code:** 500 INTERNAL_SERVER_ERROR <br />
- **Content: ** `{ "errors": "이미 좋아요한 글입니다" }`
+ **Content: ** `{ "errors": "아직 좋아요하지 않은 글입니다." }`
     
