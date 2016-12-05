@@ -26,7 +26,6 @@
 | like_user 	| \<user_pk\> 	|
 | post 	| \<post_pk\> 	|
 * **Error Response:**
-
  * **Code:** 500 INTERNAL_SERVER_ERROR <br />
  **Content: ** `{ "errors": "이미 좋아요한 글입니다" }`
     
