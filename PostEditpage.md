@@ -3,7 +3,7 @@
   Returns json data about PostDetailAdd
 
 * **URL**  
-  서버주소/post/<글 id값>/
+  서버주소/post/<post의 id값>/
 * **Method:**
 
   `PUT`
