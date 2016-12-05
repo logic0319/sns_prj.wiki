@@ -20,12 +20,12 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 OK <br />
     **Content:** `{ "success": "Successfully logged out." }`
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 404 Unauthorized <br />
     **Content:** `{ "detail": "Invalid token." }`
 
 
