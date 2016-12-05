@@ -21,12 +21,10 @@
 
   * **Code:** 201 Created <br />
 
-
-   | 변수명 	| 값 	|
-   |:---------:	|:---------:	|
-   | like_user 	| user_pk 	|
-   | post 	| post_pk 	|
-
+| 변수명 	| 값 	|
+|:---------:	|:---------:	|
+| like_user 	| \<user_pk\> 	|
+| post 	| \<post_pk\> 	|
 * **Error Response:**
 
   * **Code:** 500 INTERNAL_SERVER_ERROR <br />
