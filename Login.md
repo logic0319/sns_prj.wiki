@@ -21,7 +21,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 <br OK />
     **Content:** 
 
 | 변수명 | 값 |
