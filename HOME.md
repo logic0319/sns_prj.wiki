@@ -13,7 +13,7 @@
 ###1.1 Signup
 ###1.2 Login
 ###1.3 Logout
-
+  
 ## Doing
 
 ## To Do
@@ -23,8 +23,9 @@
 ###1.7 EmailAuthentication
 
 #2.0 Post
-## Done
+## Done  
 
+  
 ## Doing
 ###2.1.0 PostList-basic
 ###2.1.2 PostList-mylist
@@ -35,7 +36,7 @@
 ###2.6 PostLike
 ###2.7 PostBookMark
 
-## To Do
+## To Do  
 ###2.1.1 PostList-distance
 ###2.1.3 PostList-bookmarks
 ###2.1.4 PostList-Hashsearch
