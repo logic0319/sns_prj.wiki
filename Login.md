@@ -21,7 +21,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br OK />
+  * **Code:** 200 OK <br  />
     **Content:** 
 
 | 변수명 | 값 |
@@ -35,5 +35,5 @@
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 400 Bad Request <br />
     **Content:** `{"non_field_errors":["Unable to log in with provided credentials"]}`
