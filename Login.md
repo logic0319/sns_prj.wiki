@@ -22,10 +22,16 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ "key":"<token 값>", 
-    "user":"<user_pk>","user_email":"<useremail>",
-    "user_gender":"<usergender>",
-    "user_age":"<user_age>"}`
+    **Content:** 
+
+| 변수명 | 값 |
+|-------------|----------------|
+| key | \<token 값\> |
+| user | \<user_pk\> |
+| user\_email | \<useremail\> |
+| user_gender | \<usergender\> |
+| user_age | \<user_age\> |
+|  |  |
  
 * **Error Response:**
 
