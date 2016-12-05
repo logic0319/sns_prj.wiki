@@ -1,6 +1,7 @@
 # PostLikeView
 ----
-  Returns json data about PostLikeView.
+  Returns json data about PostLikeView. 좋아요를 생성하는 view.
+
 
 * **URL**  
   서버주소/post/\<post의 pk값\>/like/
