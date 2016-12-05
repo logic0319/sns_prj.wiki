@@ -10,7 +10,7 @@
 
 #1.0 Member
 ## DONE
-###1.1 Signup
+###1.1 [signup](https://github.com/YongPilMoon/sns_prj/wiki/SignUpPage)
 ###1.2 Login
 ###1.3 Logout
   
