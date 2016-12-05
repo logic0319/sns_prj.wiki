@@ -10,7 +10,7 @@
 
 #1.0 Member
 ## DONE
-###1.1 [signup](https://github.com/YongPilMoon/sns_prj/wiki/SignUpPage)
+###1.1 [Signup](https://github.com/YongPilMoon/sns_prj/wiki/SignUpPage)
 ###1.2 Login
 ###1.3 Logout
   
@@ -27,9 +27,9 @@
 
   
 ## Doing
-###2.1.0 PostList-basic
-###2.1.2 PostList-mylist
-###2.2 PostDetail
+###2.1.0 [PostList-basic](https://github.com/YongPilMoon/sns_prj/wiki/PostListPage)
+###2.1.2 [PostList-mylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
+###2.2 [PostDetail](https://github.com/YongPilMoon/sns_prj/wiki/PostDetailPage)
 ###2.3 PostAdd
 ###2.4 PostEdit
 ###2.5 PostDelete
