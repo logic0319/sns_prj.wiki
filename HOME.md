@@ -25,6 +25,7 @@
 #2.0 Post
 ## Done
 
+## Doing
 ###2.1.0 PostList-basic
 ###2.1.2 PostList-mylist
 ###2.2 PostDetail
