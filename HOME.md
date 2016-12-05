@@ -6,6 +6,7 @@
 #### API 문서내에 있는 <>은 서로의 입력 혹은 출력값을 나타내는 기호입니다. 실제로 입력할 때는 빼고 입력하셔야 합니다.
 #### 글과 유저에는 기본적으로 데이터베이스에 저장되면 지워지기전까지 불변하는 고유한 숫자를 부여받습니다. 그 값을 id 라고 부르는데 pk도 id와 같은 것이라고 생각하셔도 무방합니다. 
 #### 아직 형식이 정해지지 않은 부분은 미정이라고 명시해 두었으며, 뷰를 완성하기 전이기 때문에 변화가 있을 수 있습니다. 양해 부탁드려요. 
+#### Done은 API 서버에 올라간 기능을 말합니다. Doing은 API 문서 설계를 하고 있는 문서들입니다. 
 
 #1.0 Member
 ## DONE
@@ -13,6 +14,7 @@
 ###1.2 Login
 ###1.3 Logout
 
+## Doing
 
 ## To Do
 ###1.4 UserDetail
@@ -23,14 +25,16 @@
 #2.0 Post
 ## Done
 
-## To Do
 ###2.1.0 PostList-basic
-###2.1.1 PostList-distance
 ###2.1.2 PostList-mylist
-###2.1.3 PostList-bookmarks
-###2.1.4 PostList-Hashsearch
-
 ###2.2 PostDetail
 ###2.3 PostAdd
 ###2.4 PostEdit
 ###2.5 PostDelete
+###2.6 PostLike
+###2.7 PostBookMark
+
+## To Do
+###2.1.1 PostList-distance
+###2.1.3 PostList-bookmarks
+###2.1.4 PostList-Hashsearch
