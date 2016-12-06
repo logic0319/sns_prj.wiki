@@ -34,7 +34,7 @@
 ###2.4 [PostDelete](https://github.com/YongPilMoon/sns_prj/wiki/PostDeletePage)
 ###2.5 PostLike
 ###2.6 PostBookMark
-###3.1 CommentAdd
+###3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
 
 
 ## To Do  
