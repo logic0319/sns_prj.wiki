@@ -23,6 +23,21 @@
  
 * **Error Response:**
 
+# hashtags 검색
+----
 
+url
 
+* **URL**  
+  서버주소/post/?hashtags__name=<tag>/
+* **Method:**
 
+  `GET`
+  
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+  None
