@@ -30,11 +30,11 @@
 ###2.1.0 [PostList-basic](https://github.com/YongPilMoon/sns_prj/wiki/PostListPage)
 ###2.1.2 [PostList-mylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
 ###2.2 [PostDetail](https://github.com/YongPilMoon/sns_prj/wiki/PostDetailPage)
-###2.3 PostAdd
-###2.4 PostEdit
-###2.5 PostDelete
-###2.6 PostLike
-###2.7 PostBookMark
+###2.3 [PostAdd](https://github.com/YongPilMoon/sns_prj/wiki/PostAddPage)
+###2.4 [PostDelete](https://github.com/YongPilMoon/sns_prj/wiki/PostDeletePage)
+###2.5 PostLike
+###2.6 PostBookMark
+
 
 ## To Do  
 ###2.1.1 PostList-distance
