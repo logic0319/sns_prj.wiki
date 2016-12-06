@@ -27,7 +27,7 @@
     **Content:** `{ ["content": "This field is required."] }`
   
   * **Code:** 400 Not found <br />
-    **Content:** `{ "post": "Invalid pk \"3\" - object does not exist."}
+    **Content:** `{ "post": "Invalid pk \"3\" - object does not exist."}`
   
   * **Code:** 401 Unauthorized <br />
     **Content:** `{ "detail": "Invalid token"}`
