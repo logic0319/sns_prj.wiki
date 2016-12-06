@@ -27,7 +27,7 @@
 ----
 
 * **URL**  
-  서버주소/post/?hashtags__name=<tag>/
+  서버주소/post/?hashtags__name=\<tag>/
 * **Method:**
 
   `GET`
