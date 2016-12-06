@@ -41,4 +41,13 @@
 ###2.1.1 PostList-distance
 ###2.1.3 PostList-bookmarks
 ###2.1.4 PostList-Hashsearch
-###2.1.5 PostComment_Alarm
+
+## API ERROR CODE 처리
+에러코드는 header에 담겨 반환 됩니다.  
+### 200 성공
+### 201 CREATE 성공(ex: post add, sign up)
+### 204 DELEDE 성공
+### 400 Bad Request - field validation 실패시
+### 401 Unauthorized - API 인증,인가 실패
+### 404 Not found ? 해당 리소스가 없음
+### 500 Internal Server Error - 그외 에러(중복)
