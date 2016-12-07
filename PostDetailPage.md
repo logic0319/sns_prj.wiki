@@ -35,6 +35,7 @@
 | img | \<이미지 url\> |
 | hashtags | [{ "name": "\<tag1\>"}, { "name": "\<tag2\>"}, ..] |
 | author | \<글쓴이 pk\> |
+| is_bookmarked | \<북마크 여부\> |
 
 * **Error Response:**
 
