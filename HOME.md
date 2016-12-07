@@ -11,8 +11,8 @@
 #1.0 Member
 ## DONE
 ###1.1 [Signup](https://github.com/YongPilMoon/sns_prj/wiki/SignUpPage)
-###1.2 Login
-###1.3 Logout
+###1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/Login)
+###1.3 [Logout](https://github.com/YongPilMoon/sns_prj/wiki/LogOutPage)
   
 ## Doing
 
@@ -32,8 +32,10 @@
 ###2.2 [PostDetail](https://github.com/YongPilMoon/sns_prj/wiki/PostDetailPage)
 ###2.3 [PostAdd](https://github.com/YongPilMoon/sns_prj/wiki/PostAddPage)
 ###2.4 [PostDelete](https://github.com/YongPilMoon/sns_prj/wiki/PostDeletePage)
-###2.5 PostLike
-###2.6 PostBookMark
+###2.5 [PostLike](https://github.com/YongPilMoon/sns_prj/wiki/PostLike)
+####2.5.1 [PostLike_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostLike_delete)
+###2.6 [PostBookMark](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark)
+####2.6.1 [PostBookMark_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark_delete)
 ###3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
 ###3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
 ###3.3 [CommentDelete](https://github.com/YongPilMoon/sns_prj/wiki/CommentDelete)
