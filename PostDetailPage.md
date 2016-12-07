@@ -23,19 +23,23 @@
 
     **Content:**  
 
-| 변수명 | 값 |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| id | \<post의 id값\> |
-| content | \<post의 본문\> |
-| like\_users\_counts | \<글에 좋아요 한 사람 수\> |
-| created_date | \<글을 처음 저장한 시간\> |
-| modified_date | \<글 수정시간\> |
-| view_counts | \<글 조회횟수\> |
-| comments_counts | \<댓글 수\> |
-| img | \<이미지 url\> |
-| hashtags | [{ "name": "\<tag1\>"}, { "name": "\<tag2\>"}, ..] |
-| author | \<글쓴이 pk\> |
-| is_bookmarked | \<북마크 여부\> |
+
+| 변수명             | 값                  |
+|--------------------|---------------------|
+| id                 | <글 id>             |
+| content            | <본문>              |
+| author             | <유저 id>           |
+| created\_date      | <작성 시간>         |
+| modified\_date     | <수정 시간>         |
+| view\_counts       | <조회수>            |
+| like\_user\_counts | <좋아요 한 유저 수> |
+| distance           | <거리값>            |
+| is_bookmarked      | <북마크 했나요>     |
+| is_like            | <좋아요 했나요>     |
+| comment\_counts    | <댓글 수>           |
+| hashtags           | <해쉬태그들>        |
+| img                | <img url주소>       |
+|                    |                     |
 
 * **Error Response:**
 
