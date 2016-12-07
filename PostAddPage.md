@@ -16,7 +16,7 @@
 
   `content`, `hashtags`, `img`
 
-* 이미지를 넣지 않으면 랜덤으로 default이미지중 한장이 반환 됩니다.
+* 이미지를 넣지 않으면 랜덤으로 default이미지 중 한장이 반환 됩니다.
 
 * **Success Response:**
 
