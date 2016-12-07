@@ -34,9 +34,7 @@
 | background_img | \<미정\> |
 | hashtags | [{ "name": "\<tag1\>"}, { "name": "\<tag2\>"}, ..] |
 | author | \<글쓴이 pk\> |
-| comments | [{ "id" : "\<댓글 작성자의 pk\>", "author": "\<댓글 작성자의 pk\>", "contents": "\<댓글 내용\>","created_date":"\<댓글 생성 시간\>" }, ..] |
-|  |  |
-|  |  |
+
 
 * **Error Response:**
 
