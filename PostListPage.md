@@ -1,6 +1,6 @@
 # PostList
 ----
-  Returns json data about PostLIst.
+  Returns json data about PostList.
 
 * **URL**  
   서버주소/post/
@@ -18,7 +18,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 OK <br />
     **Content:** 
 
 | 변수명   | 내부 변수명        | 값                     |
@@ -36,6 +36,22 @@
 |          | img\_thumbnail     | <thumbnail_img url>    |
 |          |                    |                        |
 
+예시){
+  "next": "http://127.0.0.1:8000/post/?cursor=cD0yMDE2LTEyLTA3KzExJTNBMTglM0EzOS44MTQ0NzklMkIwMCUzQTAw",
+  "previous": null,
+  "results": [
+    {
+      "id": 52,
+      "content": "끼어드는 글",
+      "author": 9,
+      "created_date": "2016-12-07T11:22:29.071729Z",
+      "modified_date": "2016-12-07T11:22:29.071766Z",
+      "like_users_counts": 0,
+      "comments_counts": 0,
+      "distance": 0,
+      "img_thumbnail": null
+    },
+
 * **Error Response:**
 
 # hashtags 검색
@@ -43,6 +59,7 @@
 
 * **URL**  
   서버주소/post/?hashtags__name=\<tag>/
+
 * **Method:**
 
   `GET`
