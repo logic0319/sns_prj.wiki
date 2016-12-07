@@ -1,6 +1,6 @@
-# CommentAdd
+# CommentList
 ----
-  Returns json data about CommentAdd
+  Returns json data about CommentList
 
 * **URL**  
   서버주소/post/\<post pk값>/comment/
@@ -18,7 +18,7 @@
 
 * **Success Response:**
 
-  * **Code:** 201 Created <br/>
+  * **Code:** 200 OK <br/>
     **Content:** `[{ "id": "<comment의 id값>", "post": "<post의 id값>", "content": "<댓글 내용>",  "author": "<유저 pk>", "created_date": "<댓글 생성 날짜>" }, ..]`
  
 * **Error Response:**
