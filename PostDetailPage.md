@@ -31,10 +31,10 @@
 | created_date | \<글을 처음 저장한 시간\> |
 | modified_date | \<글 수정시간\> |
 | view_counts | \<글 조회횟수\> |
-| background_img | \<미정\> |
+| comments_counts | \<댓글 수\> |
+| img | \<이미지 url\> |
 | hashtags | [{ "name": "\<tag1\>"}, { "name": "\<tag2\>"}, ..] |
 | author | \<글쓴이 pk\> |
-
 
 * **Error Response:**
 
