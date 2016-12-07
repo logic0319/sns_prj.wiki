@@ -35,7 +35,7 @@
 ###2.5 PostLike
 ###2.6 PostBookMark
 ###3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
-
+###3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
 
 ## To Do  
 ###2.1.1 PostList-distance
