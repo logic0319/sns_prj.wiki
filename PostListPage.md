@@ -36,21 +36,6 @@
 |          | img\_thumbnail     | <thumbnail_img url>    |
 |          |                    |                        |
 
-예시){
-  "next": "http://127.0.0.1:8000/post/?cursor=cD0yMDE2LTEyLTA3KzExJTNBMTglM0EzOS44MTQ0NzklMkIwMCUzQTAw",
-  "previous": null,
-  "results": [
-    {
-      "id": 52,
-      "content": "끼어드는 글",
-      "author": 9,
-      "created_date": "2016-12-07T11:22:29.071729Z",
-      "modified_date": "2016-12-07T11:22:29.071766Z",
-      "like_users_counts": 0,
-      "comments_counts": 0,
-      "distance": 0,
-      "img_thumbnail": null
-    },
 
 * **Error Response:**
 
