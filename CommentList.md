@@ -19,7 +19,17 @@
 * **Success Response:**
 
   * **Code:** 200 OK <br/>
-    **Content:** `[{ "id": "<comment의 id값>", "post": "<post의 id값>", "content": "<댓글 내용>",  "author": "<유저 pk>", "created_date": "<댓글 생성 날짜>" }, ..]`
+    **Content:** 
+
+| 외부 변수 | 내부 변수    | 값                  |
+|-----------|--------------|---------------------|
+| next      |              | <다음 10개 comment> |
+| previous  |              | <이전 10개 comment> |
+| results   | id           | <comment id>        |
+|           | post         | <post id>           |
+|           | content      | <content 내용>      |
+|           | author       | <comment 저자 id>   |
+|           | created_date | <생성 날짜>         |
  
 * **Error Response:**
 
