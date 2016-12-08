@@ -10,7 +10,7 @@
 
 
 ## 다음 작업 사항
-### 에러 내용 메시지는 현재 key값이 errors와 detail이 혼용되고 있는데 detail로 다음 버전에서 수정할 예정입니다.
+### 에러 내용 메시지는 현재 key값이 errors와 detail이 혼용되고 있는데 detail로 다음 버전에서 통일할 예정입니다.
 
 #1.0 User
 ## \#DONE
