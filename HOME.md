@@ -39,15 +39,19 @@
 ####2.5.1 [PostLike_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostLike_delete)
 ###2.6 [PostBookMark](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark)
 ####2.6.1 [PostBookMark_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark_delete)
-###3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
-###3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
-###3.3 [CommentDelete](https://github.com/YongPilMoon/sns_prj/wiki/CommentDelete)
 
 ## Doing
 
 ## To Do  
 ###2.1.3 PostList-bookmarks
 ###2.1.4 PostList-Hashsearch
+
+
+#3.0 Comment
+## **Done**
+###3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
+###3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
+###3.3 [CommentDelete](https://github.com/YongPilMoon/sns_prj/wiki/CommentDelete)
 
 ## API ERROR CODE 처리
 에러코드는 header에 담겨 반환 됩니다.  
