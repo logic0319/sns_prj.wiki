@@ -1,4 +1,4 @@
-# PostEdit
+# UserUpdate
 ----
   Returns json data about User's detail update.
 
@@ -6,7 +6,7 @@
   서버주소/member/update/<user_pk>/
 * **Method:**
 
-  `PUT`
+  `PUT` `PATCH`
   
 *  **URL Params**
 
