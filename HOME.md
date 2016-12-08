@@ -29,20 +29,20 @@
 #2.0 Post
 ## \#Done  
 ###2.1.0 [PostList-basic](https://github.com/YongPilMoon/sns_prj/wiki/PostListPage)
-####\-2.1.1 [Postlist_aroundme](https://github.com/YongPilMoon/sns_prj/wiki/Postlist_aroundme)
-####\-2.1.2 [PostList-mylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
+###\-2.1.1 [Postlist_aroundme](https://github.com/YongPilMoon/sns_prj/wiki/Postlist_aroundme)
+###\-2.1.2 [PostList-mylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
 ###2.2 [PostDetail](https://github.com/YongPilMoon/sns_prj/wiki/PostDetailPage)
 ###2.3 [PostAdd](https://github.com/YongPilMoon/sns_prj/wiki/PostAddPage)
 ###2.4 [PostDelete](https://github.com/YongPilMoon/sns_prj/wiki/PostDeletePage)
 ###2.5 [PostLike](https://github.com/YongPilMoon/sns_prj/wiki/PostLike)
-####\-2.5.1 [PostLike_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostLike_delete)
+###\-2.5.1 [PostLike_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostLike_delete)
 ###2.6 [PostBookMark](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark)
-####\-2.6.1 [PostBookMark_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark_delete)
+###\-2.6.1 [PostBookMark_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark_delete)
 
 
 ## To Do  
-####\-2.1.3 PostList-bookmarks
-####\-2.1.4 PostList-Hashsearch
+###\-2.1.3 PostList-bookmarks
+###\-2.1.4 PostList-Hashsearch
 
 
 #3.0 Comment
