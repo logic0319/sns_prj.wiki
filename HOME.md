@@ -8,26 +8,29 @@
 #### 아직 형식이 정해지지 않은 부분은 미정이라고 명시해 두었으며, 뷰를 완성하기 전이기 때문에 변화가 있을 수 있습니다. 양해 부탁드려요. 
 #### Done은 API 서버에 올라간 기능을 말합니다. Doing은 API 문서 설계를 하고 있는 문서들입니다. 
 
+
+## 다음 작업 사항
+### 에러 내용 메시지는 현재 key값이 errors와 detail이 혼용되고 있는데 detail로 다음 버전에서 수정할 예정입니다.
+
 #1.0 Member
 ## DONE
 ###1.1 [Signup](https://github.com/YongPilMoon/sns_prj/wiki/SignUpPage)
 ###1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/Login)
 ###1.3 [Logout](https://github.com/YongPilMoon/sns_prj/wiki/LogOutPage)
+###1.4 [Update](https://github.com/YongPilMoon/sns_prj/wiki/UserUpdate)
   
 ## Doing
 
 ## To Do
-###1.4 UserDetail
-###1.5 PasswordFind
-###1.6 PasswordChange
-###1.7 EmailAuthentication
+###1.5 UserProfile
+###1.6 PasswordFind
+###1.7 PasswordChange
+###1.8 EmailAuthentication
 
 #2.0 Post
 ## Done  
-
-  
-## Doing
 ###2.1.0 [PostList-basic](https://github.com/YongPilMoon/sns_prj/wiki/PostListPage)
+###2.1.1 [Postlist_aroundme](https://github.com/YongPilMoon/sns_prj/wiki/Postlist_aroundme)
 ###2.1.2 [PostList-mylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
 ###2.2 [PostDetail](https://github.com/YongPilMoon/sns_prj/wiki/PostDetailPage)
 ###2.3 [PostAdd](https://github.com/YongPilMoon/sns_prj/wiki/PostAddPage)
@@ -39,8 +42,10 @@
 ###3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
 ###3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
 ###3.3 [CommentDelete](https://github.com/YongPilMoon/sns_prj/wiki/CommentDelete)
+
+## Doing
+
 ## To Do  
-###2.1.1 PostList-distance
 ###2.1.3 PostList-bookmarks
 ###2.1.4 PostList-Hashsearch
 
