@@ -3,7 +3,7 @@
   Returns json data about User's detail update.
 
 * **URL**  
-  서버주소/member/update/<user_pk>/
+  서버주소/member/update/\<user_pk\>/
 * **Method:**
 
   `PUT` `PATCH`
