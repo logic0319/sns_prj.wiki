@@ -18,13 +18,13 @@
 ###1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/Login)
 ###1.3 [Logout](https://github.com/YongPilMoon/sns_prj/wiki/LogOutPage)
 ###1.4 [UserUpdate](https://github.com/YongPilMoon/sns_prj/wiki/UserUpdate)
+
+##\#Doing
 ###1.6 [PasswordSend_by_email](###1.6 PasswordFind)
-
-
+###1.7 [password_change](https://github.com/YongPilMoon/sns_prj/wiki/Password_Change)
 
 ## To Do
 ###1.5 UserProfile
-###1.7 PasswordChange
 ###1.8 EmailAuthentication
 
 #2.0 Post
