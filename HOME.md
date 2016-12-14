@@ -13,22 +13,16 @@
 ### 에러 내용 메시지는 현재 key값이 errors와 detail이 혼용되고 있는데 detail로 다음 버전에서 통일할 예정입니다.
 
 #1.0 User
-## \#DONE
 ###1.1 [Signup](https://github.com/YongPilMoon/sns_prj/wiki/SignUpPage)
 ###1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/Login)
 ###1.3 [Logout](https://github.com/YongPilMoon/sns_prj/wiki/LogOutPage)
 ###1.4 [UserUpdate](https://github.com/YongPilMoon/sns_prj/wiki/UserUpdate)
-
-##\#Doing
 ###1.6 [PasswordSend_by_email](###1.6 PasswordFind)
 ###1.7 [password_change](https://github.com/YongPilMoon/sns_prj/wiki/Password_Change)
-
-## To Do
 ###1.5 UserProfile
 ###1.8 EmailAuthentication
 
 #2.0 Post
-## \#Done  
 ###2.1.0 [PostList-basic](https://github.com/YongPilMoon/sns_prj/wiki/PostListPage)
 ###\-2.1.1 [Postlist_aroundme](https://github.com/YongPilMoon/sns_prj/wiki/Postlist_aroundme)
 ###\-2.1.2 [PostList-mylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
@@ -42,13 +36,7 @@
 ###\-2.6.1 [PostBookMark_delete](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark_delete)
 
 
-## To Do  
-###\-2.1.3 PostList-bookmarks
-###\-2.1.4 PostList-Hashsearch
-
-
 #3.0 Comment
-## \#Done
 ###3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
 ###3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
 ###3.3 [CommentDelete](https://github.com/YongPilMoon/sns_prj/wiki/CommentDelete)
