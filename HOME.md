@@ -29,6 +29,7 @@
  - 2.1.1 [PostlistAroundme](https://github.com/YongPilMoon/sns_prj/wiki/Postlist_aroundme)
  - 2.1.2 [PostListMylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
  - 2.1.3 [PostListHashtag](https://github.com/YongPilMoon/sns_prj/wiki/HashTagSearch)
+ - 2.1.4 [PostListBookmarks](https://github.com/YongPilMoon/sns_prj/wiki/Postlist_bookmark)
 - 2.2 [PostDetail](https://github.com/YongPilMoon/sns_prj/wiki/PostDetailPage)
 - 2.3 [PostAdd](https://github.com/YongPilMoon/sns_prj/wiki/PostAddPage)
 - 2.4 [PostDelete](https://github.com/YongPilMoon/sns_prj/wiki/PostDeletePage)
