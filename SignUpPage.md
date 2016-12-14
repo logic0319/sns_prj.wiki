@@ -22,7 +22,8 @@
   * **Code:** 200 <br />
     **Content:** 
 
-|---------------------------------------------------------|
+|                 |                                       |
+|-----------------|---------------------------------------|
 | key             | \<토큰\>                              |
 | user            | \<13(유저고유pk)\>                    |
 | email           | \<yunsu@naver.com\>                   |
@@ -31,6 +32,7 @@
 | latitude        | \<0.00300\>                           |
 | hardness        | \<0.00021\>                           |
 | registration_id | \<jiakjiq:jqwjerkjiajfijillaldfjiqw\> |
+
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
