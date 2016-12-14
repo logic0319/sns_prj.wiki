@@ -17,7 +17,7 @@
 - 1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/Login)
 - 1.3 [Logout](https://github.com/YongPilMoon/sns_prj/wiki/LogOutPage)
 - 1.4 [UserUpdate](https://github.com/YongPilMoon/sns_prj/wiki/UserUpdate)
-- 1.5 UserProfile
+- 1.5 [UserProfile](https://github.com/YongPilMoon/sns_prj/wiki/UserProfile)
 - 1.6 [PasswordSendByEmail](###1.6 PasswordFind)
 - 1.7 [PasswordChange](https://github.com/YongPilMoon/sns_prj/wiki/Password_Change)
 - 1.8 [AlarmList](https://github.com/YongPilMoon/sns_prj/wiki/AlarmList)
