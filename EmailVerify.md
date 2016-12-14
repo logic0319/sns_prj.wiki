@@ -1,7 +1,8 @@
 
 #login
 ------
-  Returns json data about login.
+  Returns json data about EmailVerfy.
+
 
 * **URL**
 
