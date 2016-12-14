@@ -22,7 +22,7 @@
 - 1.7 [PasswordChange](https://github.com/YongPilMoon/sns_prj/wiki/Password_Change)
 - 1.8 [AlarmList](https://github.com/YongPilMoon/sns_prj/wiki/AlarmList)
  - 1.8.1 [AlarmDelete](https://github.com/YongPilMoon/sns_prj/wiki/AlarmDelete)
- - 1.8.2 PostAlarmDelete
+ - 1.8.2 [PostAlarmDelete](https://github.com/YongPilMoon/sns_prj/wiki/AlarmPostDelete)
 
 ##2.0 Post
 - 2.1.0 [PostListBasic](https://github.com/YongPilMoon/sns_prj/wiki/PostListPage)
