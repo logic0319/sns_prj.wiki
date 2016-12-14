@@ -30,7 +30,7 @@
 | age                      | \<1993-07-14\>                        |
 | latitude                 | \<0.00300\>                           |
 | hardness                 | \<0.00021\>                           |
-| registration_id          | \<jiakjiq:jqwjerkjiajfijillaldfjiqw\> |
+| registration_id          | \<FCM 기기 아이디값\> |
  
 * **Error Response:**
 
