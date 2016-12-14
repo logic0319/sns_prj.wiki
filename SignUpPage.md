@@ -20,12 +20,17 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ "key":"<token 값>",   
-    "user":"<user_pk>","user_email":"<useremail>",  
-    "user_gender":"<M or F>",  
-    "user_age":"<1993-07-14>",   
-    "registration_id":"akjdskfjalsdjfwqerj",  
-}`
+    **Content:** 
+
+| key                      | \<토큰\>                              |
+|--------------------------|---------------------------------------|
+| user                     | \<13(유저고유pk)\>                    |
+| email                    | \<yunsu@naver.com\>                   |
+| gender                   | \<M or F\>                            |
+| age                      | \<1993-07-14\>                        |
+| latitude                 | \<0.00300\>                           |
+| hardness                 | \<0.00021\>                           |
+| registration_id          | \<jiakjiq:jqwjerkjiajfijillaldfjiqw\> |
  
 * **Error Response:**
 
