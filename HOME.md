@@ -44,6 +44,9 @@
 - 3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
 - 3.3 [CommentDelete](https://github.com/YongPilMoon/sns_prj/wiki/CommentDelete)
 
+##4.0 HashTag
+- 4.1 [HashTagList](https://github.com/YongPilMoon/sns_prj/wiki/HashTagsList)
+
 ## API ERROR CODE 처리
 에러코드는 header에 담겨 반환 됩니다.  
 - 200 성공
