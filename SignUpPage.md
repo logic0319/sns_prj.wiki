@@ -22,15 +22,15 @@
   * **Code:** 200 <br />
     **Content:** 
 
-| key                      | \<토큰\>                               |
-| user                     | \<유저 고유 pk\>                        |
+|--------------------------|---------------------------------------|
+| key                      | \<토큰\>                              |
+| user                     | \<13(유저고유pk)\>                    |
 | email                    | \<yunsu@naver.com\>                   |
 | gender                   | \<M or F\>                            |
 | age                      | \<1993-07-14\>                        |
 | latitude                 | \<0.00300\>                           |
 | hardness                 | \<0.00021\>                           |
-| registration_id          | \<FCM 기기 아이디값\> |
- 
+| registration_id          | \<jiakjiq:jqwjerkjiajfijillaldfjiqw\> |
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
