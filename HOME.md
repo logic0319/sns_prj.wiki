@@ -12,7 +12,7 @@
 ## 다음 작업 사항
 ### 에러 내용 메시지는 현재 key값이 errors와 detail이 혼용되고 있는데 detail로 다음 버전에서 통일할 예정입니다.
 
-#1.0 User
+##1.0 User
 - 1.1 [Signup](https://github.com/YongPilMoon/sns_prj/wiki/SignUpPage)
 - 1.2 [Login](https://github.com/YongPilMoon/sns_prj/wiki/Login)
 - 1.3 [Logout](https://github.com/YongPilMoon/sns_prj/wiki/LogOutPage)
@@ -25,7 +25,7 @@
  - 1.9.1 AlarmDelete
  - 1.9.2 PostAlarmDelete
 
-#2.0 Post
+##2.0 Post
 - 2.1.0 [PostListBasic](https://github.com/YongPilMoon/sns_prj/wiki/PostListPage)
  - 2.1.1 [PostlistAroundme](https://github.com/YongPilMoon/sns_prj/wiki/Postlist_aroundme)
  - 2.1.2 [PostListMylist](https://github.com/YongPilMoon/sns_prj/wiki/MyPostsPage)
@@ -39,12 +39,12 @@
  - 2.6.1 [PostBookMarkDelete](https://github.com/YongPilMoon/sns_prj/wiki/PostBookMark_delete)
 
 
-#3.0 Comment
+##3.0 Comment
 - 3.1 [CommentAdd](https://github.com/YongPilMoon/sns_prj/wiki/CommentAdd)
 - 3.2 [CommentList](https://github.com/YongPilMoon/sns_prj/wiki/CommentList)
 - 3.3 [CommentDelete](https://github.com/YongPilMoon/sns_prj/wiki/CommentDelete)
 
-# API ERROR CODE 처리
+## API ERROR CODE 처리
 에러코드는 header에 담겨 반환 됩니다.  
 - 200 성공
 - 201 CREATE 성공(ex: post add, sign up)
