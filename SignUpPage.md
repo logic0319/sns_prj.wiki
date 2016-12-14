@@ -22,8 +22,8 @@
   * **Code:** 200 <br />
     **Content:** 
 
-| key                      | \<토큰\>                              |
-| user                     | \<유저 고유 pk\>                    |
+| key                      | \<토큰\>                               |
+| user                     | \<유저 고유 pk\>                        |
 | email                    | \<yunsu@naver.com\>                   |
 | gender                   | \<M or F\>                            |
 | age                      | \<1993-07-14\>                        |
