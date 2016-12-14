@@ -23,7 +23,7 @@
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-  * **Content: ** `{ "detail": "Not Found" }`
+  * **Content:** `{ "detail": "Not Found" }`
     
     
 
