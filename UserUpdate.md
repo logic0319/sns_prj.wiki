@@ -14,7 +14,7 @@
 
 * **Data Params**
 
-다음 중 택 1일경우 PATCH로 접근해주세요 `gender`, `age`, `latitude`, `hardness` `registration_id`
+다음 중 택 1일경우 PATCH로 접근해주세요  
 모두 선택일 경우 PUT으로 접근해주세요.
 
 | params   | 입력 형식  |
