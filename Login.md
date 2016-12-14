@@ -31,8 +31,7 @@
 | user\_email | \<useremail\> |
 | user_gender | \<usergender\> |
 | user_age | \<user_age\> |
-|  |  |
- 
+
 * **Error Response:**
 
   * **Code:** 400 Bad Request <br />
