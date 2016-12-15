@@ -34,7 +34,7 @@
 |                  | modified_date     | 수정시간                 |
 |                  | like_users_counts | 이글에 좋아요 한 사람 수 |
 |                  | comments_counts   | 댓글 수                  |
-|                  | distance          | 나와의 거리              |
+|                  | distance          | 나와의 거리(km)       |
 |                  | img_thumbnail     | 이미지 썸네일 url        |
 
 * **Error Response:**
