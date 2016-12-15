@@ -3,7 +3,7 @@
   Returns json data about MyBookmark posts
 * **URL**  
 
-  서버주소/post/bookmark/
+  서버주소/post/bookmark_list/
   
 * **Method:**
 
