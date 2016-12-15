@@ -3,7 +3,7 @@
   Return UserProfile.
 * **URL**  
 
-  서버주소/post/userprofile/
+  서버주소/member/userprofile/
   
 * **Method:**
 
