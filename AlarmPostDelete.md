@@ -3,7 +3,7 @@
   해당 포스트의 pk에 해당하는 알람을 모두 지웁니다.
 
 * **URL**  
-  서버주소/memeber/alarm/post/<포스트 id>/delete/
+  서버주소/member/alarm/post/<포스트 id>/delete/
 
 * **Method:**
   `DELETE`
