@@ -3,7 +3,7 @@
   해당 pk에 해당하는 알람을 지웁니다.
 
 * **URL**  
-  서버주소/memeber/<알람 id>/delete/
+  서버주소/member/<알람 id>/delete/
 
 * **Method:**
   `DELETE`
